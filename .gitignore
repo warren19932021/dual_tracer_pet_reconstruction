@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# System files
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated results
+outputs/
+*.npz
+*.log
