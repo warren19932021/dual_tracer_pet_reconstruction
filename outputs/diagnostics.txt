@@ -1,0 +1,58 @@
+Dual-tracer 2D Siddon sparse-matrix diagnostics
+Raw C shape = (6390, 16384)
+Raw zero-response LOR rows = 0
+Filtered C shape = (6390, 16384)
+Filtered C nnz = 1056128
+Filtered C density = 1.008778e-02
+Zero rows after filtering = 0
+Active reconstruction pixels = 16304
+Zero-sensitivity pixels fixed to zero = 80
+Minimum non-zero sensitivity = 2.367084e-02
+n_detectors = 180
+max_detector_offset = 35
+gamma_fixed_iteration = 500
+n_iterations = 500
+reference_initial_value = 1.000e+05
+gamma_dt_initial_value = 1.000e+05
+beta_dt_initial_value = 1.000e+05
+
+Iteration 1:
+  beta_ref_inner = 5.755931e+05
+  beta_dt_inner  = 1.612092e+05
+  gamma_ref_inner = 6.682286e+05
+  gamma_dt_inner  = 4.969721e+05
+  gamma_ref_outer = 5.577593e+05
+  gamma_dt_outer  = 4.191054e+05
+  beta_dt_gamma_only = 1.237608e+05
+Iteration 10:
+  beta_ref_inner = 2.432860e+06
+  beta_dt_inner  = 1.980698e+06
+  gamma_ref_inner = 1.777654e+06
+  gamma_dt_inner  = 1.783227e+06
+  gamma_ref_outer = 1.573202e+06
+  gamma_dt_outer  = 1.557382e+06
+  beta_dt_gamma_only = 3.391951e+05
+Iteration 50:
+  beta_ref_inner = 2.496645e+06
+  beta_dt_inner  = 2.393316e+06
+  gamma_ref_inner = 1.745792e+06
+  gamma_dt_inner  = 1.743646e+06
+  gamma_ref_outer = 1.707345e+06
+  gamma_dt_outer  = 1.707571e+06
+  beta_dt_gamma_only = 1.155032e+05
+Iteration 100:
+  beta_ref_inner = 2.497924e+06
+  beta_dt_inner  = 2.444329e+06
+  gamma_ref_inner = 1.746349e+06
+  gamma_dt_inner  = 1.745003e+06
+  gamma_ref_outer = 1.721654e+06
+  gamma_dt_outer  = 1.722274e+06
+  beta_dt_gamma_only = 6.231828e+04
+Iteration 500:
+  beta_ref_inner = 2.499273e+06
+  beta_dt_inner  = 2.486597e+06
+  gamma_ref_inner = 1.747545e+06
+  gamma_dt_inner  = 1.746801e+06
+  gamma_ref_outer = 1.739443e+06
+  gamma_dt_outer  = 1.739859e+06
+  beta_dt_gamma_only = 1.411615e+04
